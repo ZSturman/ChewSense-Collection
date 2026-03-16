@@ -1,0 +1,76 @@
+{
+  "assetsFolder" : {
+    "path" : "\/Users\/zacharysturman\/Downloads\/PORTFOLIO\/Technology\/ChewSense Collection\/01-current-systems\/chewsense-data-collection-and-labeling\/AssetFolder"
+  },
+  "category" : "System",
+  "createdAt" : 782236017.360592,
+  "description" : "ChewSense is an iOS app that helps people slow down while they eat and pay more attention to their habits. It uses the motion sensors in AirPods to pick up chewing—mainly through X-axis acceleration—and gives gentle alerts when someone might be eating too fast. The app records motion and optional video so it can learn a person’s eating pattern and adjust over time. The goal is simple: improve digestion, avoid overeating, and make meals feel more mindful without asking the user to track anything manually.",
+  "domain" : "Technology",
+  "featured" : false,
+  "filePath" : "file:\/\/\/Users\/zacharysturman\/Downloads\/PORTFOLIO\/Technology\/ChewSense%20Collection\/01-current-systems\/chewsense-data-collection-and-labeling\/Chew%20Sense.folio\/",
+  "id" : "96B6C759-C77C-41F9-AFA1-64325010C604",
+  "images" : {
+    "banner" : {
+      "customAspectRatio" : [
+        1536,
+        1024
+      ],
+      "id" : "16B6C2A0-3C82-438D-A57B-470DA6095D5C",
+      "path" : "banner.png"
+    },
+    "poster" : {
+      "customAspectRatio" : [
+        1536,
+        1024
+      ],
+      "id" : "806FFDD5-E95E-434E-A105-4E89584F71F7",
+      "path" : "poster.png"
+    },
+    "thumbnail" : {
+      "customAspectRatio" : [
+        1024,
+        1024
+      ],
+      "id" : "6E68D9ED-4F8D-4E4C-8EAD-334A028A4990",
+      "path" : "thumbnail.png"
+    }
+  },
+  "isPublic" : true,
+  "mediums" : [
+    "Mobile"
+  ],
+  "phase" : "live",
+  "requiresFollowUp" : false,
+  "resources" : [
+    {
+      "category" : "app",
+      "label" : "App Store Download",
+      "type" : "iosAppStore",
+      "url" : "https:\/\/apps.apple.com\/us\/app\/chew-sense-collect-and-label\/id6755277802"
+    },
+    {
+      "category" : "repository",
+      "label" : "Repo",
+      "type" : "github",
+      "url" : "https:\/\/github.com\/ZSturman\/ChewSense---Data-Collection-and-Labeling"
+    }
+  ],
+  "status" : "done",
+  "story" : "This project started from an idea I’d been thinking about for years. I originally assumed I’d have to build my own hardware to detect chewing, which is why I bought a 3D printer and began experimenting with custom sensors. That approach got complicated fast. Instead, I looked for something people already use every day. When I found out AirPods could actually pick up chewing through their motion data, I tested it and saw that the X-axis readings were consistent enough to use. From there, I built two iOS app versions that could record motion and video while someone eats. Working through it showed me that you don’t always need custom hardware—sometimes the tools we already have are good enough to bring an idea to life.",
+  "subtitle" : "Using AirPods and motion data to help people slow down and eat more mindfully.",
+  "summary" : "An iOS app that uses AirPods’ motion sensors to detect chewing and help users eat more mindfully by slowing down their pace.",
+  "tags" : [
+    "iOS",
+    "Swift",
+    "AirPods",
+    "Machine Learning",
+    "Data Analysis",
+    "AI"
+  ],
+  "title" : "Chew Sense - Data Collection and Labelling",
+  "topics" : [
+    "Health",
+    "Eating"
+  ],
+  "updatedAt" : 786473287.596777
+}

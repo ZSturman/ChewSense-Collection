@@ -1,0 +1,40 @@
+2025-02-07 16:22:41,761 - INFO - Processing started for /Users/zacharysturman/Downloads/2025Feb07-161631
+2025-02-07 16:22:41,763 - INFO - Global start timestamp: 1738973791.594592
+2025-02-07 16:22:41,765 - INFO - Saved 45 records to /Users/zacharysturman/Desktop/export/Not-Chew/873.csv
+2025-02-07 16:22:41,766 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/529.csv
+2025-02-07 16:22:41,768 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/677.csv
+2025-02-07 16:22:41,769 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/130.csv
+2025-02-07 16:22:41,769 - INFO - Saved 37 records to /Users/zacharysturman/Desktop/export/Not-Chew/743.csv
+2025-02-07 16:22:41,770 - INFO - Saved 29 records to /Users/zacharysturman/Desktop/export/Not-Chew/185.csv
+2025-02-07 16:22:41,770 - INFO - Saved 31 records to /Users/zacharysturman/Desktop/export/Not-Chew/425.csv
+2025-02-07 16:22:41,771 - INFO - Saved 37 records to /Users/zacharysturman/Desktop/export/Not-Chew/236.csv
+2025-02-07 16:22:41,771 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/961.csv
+2025-02-07 16:22:41,772 - INFO - Saved 21 records to /Users/zacharysturman/Desktop/export/Not-Chew/840.csv
+2025-02-07 16:22:41,772 - INFO - Processing completed. Results: /Users/zacharysturman/Desktop/export
+2025-02-07 16:25:45,310 - INFO - Processing started for /Users/zacharysturman/Downloads/2025Feb07-161631
+2025-02-07 16:25:45,315 - INFO - Global start timestamp: 1738973791.594592
+2025-02-07 16:25:45,317 - INFO - Saved 45 records to /Users/zacharysturman/Desktop/export/Not-Chew/260.csv
+2025-02-07 16:25:45,317 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/19.csv
+2025-02-07 16:25:45,321 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/465.csv
+2025-02-07 16:25:45,322 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/84.csv
+2025-02-07 16:25:45,323 - INFO - Saved 37 records to /Users/zacharysturman/Desktop/export/Not-Chew/76.csv
+2025-02-07 16:25:45,326 - INFO - Saved 29 records to /Users/zacharysturman/Desktop/export/Not-Chew/826.csv
+2025-02-07 16:25:45,328 - INFO - Saved 31 records to /Users/zacharysturman/Desktop/export/Not-Chew/406.csv
+2025-02-07 16:25:45,328 - INFO - Saved 37 records to /Users/zacharysturman/Desktop/export/Not-Chew/854.csv
+2025-02-07 16:25:45,329 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/424.csv
+2025-02-07 16:25:45,329 - INFO - Saved 21 records to /Users/zacharysturman/Desktop/export/Not-Chew/654.csv
+2025-02-07 16:25:45,329 - INFO - Processing completed. Results: {'status': 'success', 'files': ['/Users/zacharysturman/Desktop/export/Not-Chew/260.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/19.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/465.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/84.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/76.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/826.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/406.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/854.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/424.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/654.csv'], 'error': None}
+2025-02-07 16:31:46,686 - INFO - Processing started for /Users/zacharysturman/Downloads/2025Feb07-161631
+2025-02-07 16:31:46,690 - INFO - Global start timestamp: 1738973791.594592
+2025-02-07 16:31:46,691 - INFO - Created folder: /Users/zacharysturman/Desktop/export/Not-Chew
+2025-02-07 16:31:46,701 - INFO - Saved 45 records to /Users/zacharysturman/Desktop/export/Not-Chew/716.csv
+2025-02-07 16:31:46,702 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/41.csv
+2025-02-07 16:31:46,702 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/206.csv
+2025-02-07 16:31:46,703 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/917.csv
+2025-02-07 16:31:46,704 - INFO - Saved 37 records to /Users/zacharysturman/Desktop/export/Not-Chew/656.csv
+2025-02-07 16:31:46,704 - INFO - Saved 29 records to /Users/zacharysturman/Desktop/export/Not-Chew/848.csv
+2025-02-07 16:31:46,707 - INFO - Saved 31 records to /Users/zacharysturman/Desktop/export/Not-Chew/591.csv
+2025-02-07 16:31:46,708 - INFO - Saved 37 records to /Users/zacharysturman/Desktop/export/Not-Chew/883.csv
+2025-02-07 16:31:46,709 - INFO - Saved 38 records to /Users/zacharysturman/Desktop/export/Not-Chew/32.csv
+2025-02-07 16:31:46,711 - INFO - Saved 21 records to /Users/zacharysturman/Desktop/export/Not-Chew/132.csv
+2025-02-07 16:31:46,712 - INFO - Processing completed. Results: {'status': 'success', 'files': ['/Users/zacharysturman/Desktop/export/Not-Chew/716.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/41.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/206.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/917.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/656.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/848.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/591.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/883.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/32.csv', '/Users/zacharysturman/Desktop/export/Not-Chew/132.csv'], 'error': None}
