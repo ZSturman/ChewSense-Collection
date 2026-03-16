@@ -1,5 +1,15 @@
-import { resolveResource } from "@tauri-apps/api/path";
+import { appDataDir, join, resolveResource } from "@tauri-apps/api/path";
 import { Command } from "@tauri-apps/api/shell";
+
+async function resolveDemoResourcePath(fileName: string): Promise<string> {
+  try {
+    const appDataPath = await appDataDir();
+    return await join(appDataPath, "demo", fileName);
+  } catch (error) {
+    console.warn("Falling back to bundled demo resource path", error);
+    return `demo/${fileName}`;
+  }
+}
 
   
 export async function calculateArea(triangle: CanvasWithPoints): Promise<CalculatedAreaResponse[] | null> {
@@ -13,9 +23,8 @@ export async function calculateArea(triangle: CanvasWithPoints): Promise<Calcula
   const pointB = `${triangle.pointB.location.charAt(0).toUpperCase()}${triangle.pointB.location.slice(1)}_${triangle.pointB.id}`;
   const pointC = `${triangle.pointC.location.charAt(0).toUpperCase()}${triangle.pointC.location.slice(1)}_${triangle.pointC.id}`;
 
-  const csvFilePath = "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/features.csv";
-
   try {
+    const csvFilePath = await resolveDemoResourcePath("features.csv");
     // Resolve the path to the executable
     console.log('Running executable to calculate area...');
     await resolveResource('bin/calculate_areas');

@@ -2,7 +2,6 @@
 //  PlainVideoPlayerView.swift
 //  VideoIMURecorderApp
 //
-//  Created by Zachary Sturman on 11/13/25.
 //
 
 

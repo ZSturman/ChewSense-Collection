@@ -8,6 +8,8 @@ Navigation: [Root](../../README.md) | [Next](../2024-2025-hows-my-eating/README.
 
 This is the beginning of the archive in recognizable form. The interface is simple and the ambitions are still close to the hardware, but the instinct is already there: capture signals, look at them, and see whether chewing might be legible through a wearable.
 
+For the public GitHub copy of this repository, the original sample chewing audio is omitted. The prototype code and notes remain so the project history is still readable without shipping raw personal media.
+
 ## What lives here
 
 - The original `ChewTracker.xcodeproj` prototype.

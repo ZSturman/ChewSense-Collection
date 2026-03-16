@@ -2,7 +2,6 @@
 //  LineGraph.swift
 //  ChewTracker
 //
-//  Created by Zachary Sturman on 10/16/23.
 //
 
 import Foundation

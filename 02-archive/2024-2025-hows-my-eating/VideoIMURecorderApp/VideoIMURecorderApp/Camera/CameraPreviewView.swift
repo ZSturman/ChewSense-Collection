@@ -2,7 +2,6 @@
 //  CameraPreviewView.swift
 //  VideoIMURecorderApp
 //
-//  Created by Zachary Sturman on 9/7/25.
 //
 
 import Foundation

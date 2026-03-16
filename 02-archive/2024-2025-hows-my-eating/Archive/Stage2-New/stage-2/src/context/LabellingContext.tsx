@@ -215,8 +215,7 @@ export const LabelProvider: React.FC<{
     const getCorrectSource = async () => {
       try {
         const source = await appDataDir();
-       const correctPath = await join(source, selectedData.movData.path);
-        //const correctPath = "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/mouth_points.webm"
+      const correctPath = await join(source, selectedData.movData.path);
         if (!signal.aborted) {
           const tauriPath = convertFileSrc(correctPath);
           dispatch({

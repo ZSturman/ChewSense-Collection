@@ -13,6 +13,13 @@ const PieChartPlayback = forwardRef<VideoPlaybackHandle, { masterTimestamp: numb
   const { masterTimestamp, isPlaying } = props; 
   const { pressedKeys } = useKeyboard();
   const [loading, setLoading] = useState(false);
+  const initialVideoSources = {
+    one: "demo/1.webm",
+    two: "demo/2.webm",
+    three: "demo/3.webm",
+    four: "demo/4.webm",
+    five: "demo/5.webm",
+  };
 
   const playerRefs = {
     one: useRef<HTMLVideoElement | null>(null),
@@ -22,13 +29,7 @@ const PieChartPlayback = forwardRef<VideoPlaybackHandle, { masterTimestamp: numb
     five: useRef<HTMLVideoElement | null>(null),
   };
 
-  const [videoSources, setVideoSources] = useState({
-    one: "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/1.webm",
-    two: "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/2.webm",
-    three: "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/3.webm",
-    four: "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/4.webm",
-    five: "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/5.webm",
-  });
+  const [videoSources, setVideoSources] = useState(initialVideoSources);
 
   const [selectedVideo, setSelectedVideo] = useState<number>(1);
 
@@ -37,18 +38,19 @@ const PieChartPlayback = forwardRef<VideoPlaybackHandle, { masterTimestamp: numb
     const { signal } = controller;
 
     const getCorrectSource = async () => {
-      await resolveResource(videoSources.one);
-      await resolveResource(videoSources.two);
-      await resolveResource(videoSources.three);
-      await resolveResource(videoSources.four);
-      await resolveResource(videoSources.five);
       try {
+        const onePath = await resolveResource(initialVideoSources.one);
+        const twoPath = await resolveResource(initialVideoSources.two);
+        const threePath = await resolveResource(initialVideoSources.three);
+        const fourPath = await resolveResource(initialVideoSources.four);
+        const fivePath = await resolveResource(initialVideoSources.five);
+
         if (!signal.aborted) {
-          const one = convertFileSrc(videoSources.one);
-          const two = convertFileSrc(videoSources.two);
-          const three = convertFileSrc(videoSources.three);
-          const four = convertFileSrc(videoSources.four);
-          const five = convertFileSrc(videoSources.five);
+          const one = convertFileSrc(onePath);
+          const two = convertFileSrc(twoPath);
+          const three = convertFileSrc(threePath);
+          const four = convertFileSrc(fourPath);
+          const five = convertFileSrc(fivePath);
 
           setVideoSources({ one, two, three, four, five });
         }

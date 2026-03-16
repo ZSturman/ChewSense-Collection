@@ -2,7 +2,6 @@
 //  DisclaimerView.swift
 //  ChewSense_DataCollectionAndLabeling
 //
-//  Created by Zachary Sturman on 11/17/25.
 //
 
 import Foundation

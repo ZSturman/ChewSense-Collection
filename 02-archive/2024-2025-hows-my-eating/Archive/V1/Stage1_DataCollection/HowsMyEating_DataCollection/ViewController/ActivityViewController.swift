@@ -2,7 +2,6 @@
 //  ActivityViewController.swift
 //  HowsMyEating_DataCollection
 //
-//  Created by Zachary Sturman on 8/25/24.
 //
 
 import Foundation

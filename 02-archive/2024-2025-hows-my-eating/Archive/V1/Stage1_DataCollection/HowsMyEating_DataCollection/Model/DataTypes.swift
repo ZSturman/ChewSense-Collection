@@ -2,7 +2,6 @@
 //  DataTypes.swift
 //  HowsMyEating_DataCollection
 //
-//  Created by Zachary Sturman on 8/14/24.
 //
 
 import AVFoundation

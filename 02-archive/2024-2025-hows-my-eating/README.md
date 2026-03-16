@@ -8,7 +8,7 @@ Navigation: [Root](../../README.md) | [Previous](../2023-chewtracker/README.md) 
 
 This folder is the messy middle of the collection. The project stops being only a sensor experiment and starts trying to justify itself as a tool for changing eating behavior. At the same time, the archive shows how quickly that idea spills into data collection, sync validation, labeling workflows, video review, and parallel Python branches.
 
-For the public GitHub copy of this repository, raw capture media and some large generated binaries are intentionally excluded. The code, notes, and workflow structure remain, but private recordings and bulky derived artifacts do not travel with the published archive.
+For the public GitHub copy of this repository, raw capture media and some large generated binaries are intentionally excluded. The code, notes, and workflow structure remain, but raw recordings and bulky derived artifacts do not travel with the published archive.
 
 ## What lives here
 

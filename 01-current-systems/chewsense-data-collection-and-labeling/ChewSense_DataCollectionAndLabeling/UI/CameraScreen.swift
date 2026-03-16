@@ -2,7 +2,6 @@
 //  CameraScreen.swift
 //  ChewSense_DataCollectionAndLabeling
 //
-//  Created by Zachary Sturman on 11/13/25.
 //
 
 import SwiftUI

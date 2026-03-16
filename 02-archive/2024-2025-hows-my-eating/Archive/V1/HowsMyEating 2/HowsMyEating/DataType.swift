@@ -2,7 +2,6 @@
 //  DataType.swift
 //  HowsMyEating
 //
-//  Created by Zachary Sturman on 2/7/25.
 //
 
 import AVFoundation

@@ -2,7 +2,6 @@
 //  ContentView.swift
 //  VideoIMURecorderApp
 //
-//  Created by Zachary Sturman on 11/12/25.
 //
 
 

@@ -2,7 +2,6 @@
 //  iMovie_Clone_testApp.swift
 //  iMovie-Clone-test
 //
-//  Created by Zachary Sturman on 11/12/25.
 //
 
 import SwiftUI

@@ -2,7 +2,6 @@
 //  ChewSenseUITestsLaunchTests.swift
 //  ChewSenseUITests
 //
-//  Created by Zachary Sturman on 11/13/25.
 //
 
 import XCTest

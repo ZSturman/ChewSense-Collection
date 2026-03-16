@@ -2,7 +2,6 @@
 //  ChewSense_DataCollectionAndLabelingUITests.swift
 //  ChewSense_DataCollectionAndLabelingUITests
 //
-//  Created by Zachary Sturman on 11/13/25.
 //
 
 import XCTest

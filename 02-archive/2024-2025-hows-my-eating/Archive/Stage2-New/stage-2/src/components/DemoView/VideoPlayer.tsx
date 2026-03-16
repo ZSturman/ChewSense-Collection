@@ -9,6 +9,13 @@ import {
 } from "react";
 
 const VideoPlayback = forwardRef<VideoPlaybackHandle>((_, ref) => {
+  const initialVideoSources = {
+    combinedOutput: "demo/combined_output.webm",
+    lipsVideo: "demo/lips_points.webm",
+    jawlineVideo: "demo/jawline_points.webm",
+    handVideo: "demo/hand_outline.webm",
+  };
+
   const playerRefs = {
     combinedOutput: useRef<HTMLVideoElement | null>(null),
     lipsVideo: useRef<HTMLVideoElement | null>(null),
@@ -16,32 +23,24 @@ const VideoPlayback = forwardRef<VideoPlaybackHandle>((_, ref) => {
     handVideo: useRef<HTMLVideoElement | null>(null),
   };
 
-  const [videoSources, setVideoSources] = useState({
-    combinedOutput:
-      "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/combined_output.webm",
-    lipsVideo:
-      "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/lips_points.webm",
-    jawlineVideo:
-      "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/jawline_points.webm",
-    handVideo:
-      "/Users/zacharysturman/Desktop/Stage2-New/stage-2/public/demo/hand_outline.webm",
-  });
+  const [videoSources, setVideoSources] = useState(initialVideoSources);
 
   useEffect(() => {
     const controller = new AbortController();
     const { signal } = controller;
 
     const getCorrectSource = async () => {
-      await resolveResource(videoSources.combinedOutput);
-      await resolveResource(videoSources.lipsVideo);
-      await resolveResource(videoSources.jawlineVideo);
-      await resolveResource(videoSources.handVideo);
       try {
+        const combinedOutputPath = await resolveResource(initialVideoSources.combinedOutput);
+        const lipsVideoPath = await resolveResource(initialVideoSources.lipsVideo);
+        const jawlineVideoPath = await resolveResource(initialVideoSources.jawlineVideo);
+        const handVideoPath = await resolveResource(initialVideoSources.handVideo);
+
         if (!signal.aborted) {
-          const combinedOutput = convertFileSrc(videoSources.combinedOutput);
-          const lipsVideo = convertFileSrc(videoSources.lipsVideo);
-          const jawlineVideo = convertFileSrc(videoSources.jawlineVideo);
-          const handVideo = convertFileSrc(videoSources.handVideo);
+          const combinedOutput = convertFileSrc(combinedOutputPath);
+          const lipsVideo = convertFileSrc(lipsVideoPath);
+          const jawlineVideo = convertFileSrc(jawlineVideoPath);
+          const handVideo = convertFileSrc(handVideoPath);
 
           setVideoSources({ combinedOutput, lipsVideo, jawlineVideo, handVideo });
         }

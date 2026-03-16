@@ -27,4 +27,12 @@ dist/
 02-archive/2024-2025-hows-my-eating/Archive/Stage2-New/python_code/shape_predictor_68_face_landmarks.dat.bz2
 02-archive/2024-2025-hows-my-eating/Archive/V1/Stage2_Labelling/src-tauri/binaries/
 02-archive/2024-2025-hows-my-eating/Archive/Stage2-New/stage-2/src-tauri/bin/
+02-archive/2024-2025-hows-my-eating/Archive/V1/HowsMyEating 2/MyActivityClassifier.mlproj/
+02-archive/2024-2025-hows-my-eating/Archive/V1/HowsMyEating 2/**/*.mlmodel
+02-archive/2024-2025-hows-my-eating/Archive/V1/hme_stage2_labelling_2025jan15/*.log
+02-archive/2024-2025-hows-my-eating/Archive/V1/hme_stage2_labelling_2025jan15/*.spec
+02-archive/2024-2025-hows-my-eating/Archive/V1/hme_stage2_labelling_2025jan15/chunks.txt
+02-archive/2024-2025-hows-my-eating/Archive/V1/hme_stage2_labelling_2025jan15/step1_log.txt
+02-archive/2023-chewtracker/chewing_01.m4a
+04-tests-and-sandboxes/tests/VideoTimelineTest/VideoTimelineTest/example.mov
 

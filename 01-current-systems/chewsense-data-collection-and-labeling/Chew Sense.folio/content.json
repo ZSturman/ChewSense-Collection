@@ -1,13 +1,13 @@
 {
   "assetsFolder" : {
-    "path" : "\/Users\/zacharysturman\/Downloads\/PORTFOLIO\/Technology\/ChewSense Collection\/01-current-systems\/chewsense-data-collection-and-labeling\/AssetFolder"
+    "path" : "../AssetFolder"
   },
   "category" : "System",
   "createdAt" : 782236017.360592,
   "description" : "ChewSense is an iOS app that helps people slow down while they eat and pay more attention to their habits. It uses the motion sensors in AirPods to pick up chewing—mainly through X-axis acceleration—and gives gentle alerts when someone might be eating too fast. The app records motion and optional video so it can learn a person’s eating pattern and adjust over time. The goal is simple: improve digestion, avoid overeating, and make meals feel more mindful without asking the user to track anything manually.",
   "domain" : "Technology",
   "featured" : false,
-  "filePath" : "file:\/\/\/Users\/zacharysturman\/Downloads\/PORTFOLIO\/Technology\/ChewSense%20Collection\/01-current-systems\/chewsense-data-collection-and-labeling\/Chew%20Sense.folio\/",
+  "filePath" : "file:\/\/\.\/Chew%20Sense.folio\/",
   "id" : "96B6C759-C77C-41F9-AFA1-64325010C604",
   "images" : {
     "banner" : {

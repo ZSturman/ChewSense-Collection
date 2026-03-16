@@ -2,7 +2,6 @@
 //  HowsMyEating_DataCollectionUITests.swift
 //  HowsMyEating_DataCollectionUITests
 //
-//  Created by Zachary Sturman on 8/14/24.
 //  Updated on 2025-02-20
 //
 
